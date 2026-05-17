@@ -1,0 +1,23 @@
+
+{
+  "name": "诗涵的英语单词",
+  "short_name": "诗涵单词",
+  "description": "专属于马诗涵的英语四六级背单词APP",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#7c3aed",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
